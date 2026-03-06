@@ -1,0 +1,68 @@
+.button {
+    -fx-font-size: 16px;
+    -fx-background-color: #1b6301;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 15px;
+    -fx-pref-width: 100px; /* Fixed width for buttons */
+    -fx-pref-height: 80px; /* Fixed height for buttons */
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #ec6666;
+}
+
+.grid-pane {
+    -fx-padding: 20px;
+    -fx-hgap: 15px;
+    -fx-vgap: 15px;
+    -fx-background-color: #ffcccc;
+}
+
+.label {
+    -fx-font-size: 30px;
+    /*-fx-font-weight: bold;*/
+    -fx-text-fill: #ffffff;
+    -fx-padding: 10px;
+}
+
+.text-field {
+    -fx-font-size: 14px;
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 5px;
+    -fx-padding: 10px;
+}
+
+.login-button {
+    -fx-font-size: 15px;
+    -fx-background-color: #175c00;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 15px;
+    -fx-pref-width: 100px; /* Fixed width for buttons */
+    -fx-pref-height: 40px; /* Fixed height for buttons */
+    -fx-cursor: hand;
+}
+
+.login-button:hover {
+    -fx-background-color: #318516;
+}
+
+.sign-up-button {
+    -fx-font-size: 15px;
+    -fx-background-color: #175c00;
+    -fx-text-fill: #ffffff;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 15px;
+    -fx-pref-width: 100px; /* Fixed width for buttons */
+    -fx-pref-height: 40px; /* Fixed height for buttons */
+    -fx-cursor: hand;
+}
+
+.sign-up-button:hover {
+    -fx-background-color: #318516;
+}
